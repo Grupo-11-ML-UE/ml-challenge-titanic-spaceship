@@ -1,2 +1,2 @@
 model,params,cv_accuracy_mean,cv_accuracy_std,f1,roc_auc
-decision_tree,"{""model__criterion"": ""gini"", ""model__max_depth"": 10, ""model__min_samples_leaf"": 50}",0.7892550974694793,0.007058266000753547,0.7978869395042626,0.8615653722394686
+decision_tree,"{""model__criterion"": ""gini"", ""model__max_depth"": 8, ""model__min_samples_leaf"": 20}",0.7887949306209473,0.010259497465681795,0.7912003123864086,0.8762410928669313
