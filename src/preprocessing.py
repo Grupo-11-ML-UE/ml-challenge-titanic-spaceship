@@ -73,7 +73,12 @@ class CrearVariables(BaseEstimator, TransformerMixin):
 
         gastos_escalados = self.scaler_.transform(gastos_log)
         df["SpendCluster"] = self.kmeans_.predict(gastos_escalados).astype(str)
+        self.feature_names_out_ = df.columns.to_numpy()
         return df
+
+    def get_feature_names_out(self, input_features=None):
+        """Nombres de las columnas de salida, para dibujar el árbol y ver importancias."""
+        return self.feature_names_out_
 
 
 def build_preprocessor():
