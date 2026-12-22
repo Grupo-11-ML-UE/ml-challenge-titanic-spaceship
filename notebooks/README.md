@@ -5,10 +5,10 @@ versiones de un `.ipynb`.
 
 | Notebook | Rol | Responsable |
 |---|---|---|
-| `01_eda.ipynb` | A · Datos y EDA | *por decidir* |
-| `02_preprocessing.ipynb` | B · Preprocesado (y `src/preprocessing.py`) | *por decidir* |
-| `03_models_linear.ipynb` | C · Regresión logística, KNN, SVM | *por decidir* |
-| `04_models_trees.ipynb` | D · Árbol, Random Forest, Gradient Boosting | *por decidir* |
+| `01_eda.ipynb` | A · Datos y EDA | Alejandro Tapia Martínez |
+| `02_preprocessing.ipynb` | B · Preprocesado (y `src/preprocessing.py`) | Catalina Ntongono Ondo Bindang |
+| `03_models_linear.ipynb` | C · Regresión logística, KNN, SVM | Jose Javier Escudero Gómez |
+| `04_models_trees.ipynb` | D · Árbol, Random Forest, Gradient Boosting | Daniel Díaz Nogales |
 | `05_evaluation.ipynb` | Todos · Comparativa, errores y envío a Kaggle | Todos |
 
 Para usar el código común desde un notebook:
