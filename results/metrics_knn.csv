@@ -1,2 +1,2 @@
 model,params,cv_accuracy_mean,cv_accuracy_std,f1,roc_auc
-knn,"{""model__n_neighbors"": 31, ""model__weights"": ""uniform""}",0.7837328967681783,0.007442692266748543,0.7899925343605786,0.8679645642145492
+knn,"{""model__n_neighbors"": 31, ""model__weights"": ""uniform""}",0.7959275829461664,0.005931484907565815,0.7964641657222851,0.883235179545556
