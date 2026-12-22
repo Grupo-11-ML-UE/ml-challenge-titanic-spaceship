@@ -1,2 +1,2 @@
 model,params,cv_accuracy_mean,cv_accuracy_std,f1,roc_auc
-gradient_boosting,"{""model__learning_rate"": 0.05, ""model__max_depth"": 5, ""model__max_iter"": 300, ""model__min_samples_leaf"": 50}",0.7981122174496804,0.011540586495830837,0.8046702812994487,0.8763493254239109
+gradient_boosting,"{""model__learning_rate"": 0.03, ""model__max_depth"": null, ""model__max_iter"": 300, ""model__min_samples_leaf"": 50}",0.8127221509392262,0.008411945717324513,0.8159233057157127,0.9042464223543986

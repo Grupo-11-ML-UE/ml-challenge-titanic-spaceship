@@ -1,2 +1,2 @@
 model,params,cv_accuracy_mean,cv_accuracy_std,f1,roc_auc
-random_forest,"{""model__max_depth"": 12, ""model__max_features"": ""sqrt"", ""model__min_samples_leaf"": 10}",0.7968463284918981,0.008996248138198572,0.8018657980925944,0.8735652257518826
+random_forest,"{""model__max_depth"": null, ""model__max_features"": 0.5, ""model__min_samples_leaf"": 3}",0.8055894986140071,0.008796095215067546,0.8031684313723139,0.8951663025641373
